@@ -464,25 +464,3 @@ Tổng tiền = Số ngày × Đơn giá phòng
 9. Khách thanh toán và nhận phòng
 ```
 
----
-
-##  HỖ TRỢ
-
-Nếu gặp vấn đề trong quá trình sử dụng:
-1. Kiểm tra lại các bước cài đặt
-2. Xem phần "Xử lý lỗi thường gặp"
-3. Kiểm tra log lỗi trong PHP error log
-4. Liên hệ người phát triển dự án
-
----
-
-##  GHI CHÚ
-
-- Dự án sử dụng PHP session để quản lý đăng nhập
-- Mật khẩu admin/staff là plain text (không hash) để dễ quản lý
-- Mật khẩu user được hash bằng `password_hash()`
-- Database sử dụng charset utf8mb4 để hỗ trợ tiếng Việt đầy đủ
-- BASE_URL phải có dấu `/` ở đầu và cuối
-
----
-
